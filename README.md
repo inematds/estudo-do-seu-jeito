@@ -95,6 +95,33 @@ Métodos: ver e redesenhar · explicar em voz alta · exemplo da vida real · qu
 | **Claude Code / Codex** | quem ensina e quer o agente fazendo o trabalho | skill em `skill/estudo-do-seu-jeito/` |
 | **Jarvis (INTELECTO v2)** | quem já tem o assistente | plugin `estudo`: 6 ferramentas |
 
+## Quanto custa
+
+O guia e o kit são gratuitos. Você precisa de um chat de IA, e dá para começar com um gratuito. O Claude Code, que é opcional, é pago: confira o preço no site oficial. O kit não faz cobrança por uso.
+
+- **🧠 IA:** Explica a matéria a você, ajuda no plano, passa as fotos das anotações para texto e escreve as questões. Cada conversa gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** Confere se o trecho citado está na fonte, escolhe o método, monta o app do aluno, o placar e o plano da prova. Roda no computador, sem gastar IA.
+
+## O que vem no kit
+
+Este kit serve para você ajudar seu filho ou aluno a estudar do jeito que ele aprende, com questões tiradas do material da aula, mesmo sem dominar a matéria. Para isso, você recebe:
+
+**As peças principais**
+
+- **[8 pedidos prontos para a IA](estudo/prompts)**: guiam a conversa com a IA: planejar, aprender antes de ensinar, montar a semana, conferir respostas e passar o bastão.
+- **[App de estudo do aluno](estudo/guia_html.py)**: mostra leitura, esquemas, vida real, pegadinhas e questões numa página que abre sem internet e imprime a folha de resumo.
+- **[Conferência na fonte](estudo/verificador.py)**: procura no material da aula o trecho citado em cada questão, recusa se não achar e aponta resposta do aluno que não bate.
+- **[Placar dos métodos de estudo](estudo/experimento.py)**: sugere um método por objetivo, diz o motivo e mostra quantos o aluno dominou com cada um, avisando se há pouco dado.
+- **[Plano até a prova](estudo/plano.py)**: divide os objetivos pelos dias que faltam, começa pelo que o aluno errou e deixa o último dia para a revisão geral.
+- **[Painel dos 8 passos](estudo/formula.py)**: mostra quais passos da fórmula já foram feitos, o que falta e como fazer cada um, a partir dos seus registros.
+
+**O que vem junto**
+
+- **[Instruções para o Claude Code ou o Codex](skill/estudo-do-seu-jeito/SKILL.md)**: ensina a IA a planejar antes, usar só o material da aula e operar o kit com você, passo a passo.
+- **[Matéria de exemplo](estudo/exemplo)**: traz uma aula de biologia com dados inventados, em português, inglês e espanhol, para você ver o kit funcionando.
+- **[Ligação com o assistente Jarvis](estudo/intelecto_plugin.py)**: leva 6 funções do kit, como placar e plano da prova, para quem já usa o INTELECTO v2, um assistente pessoal de IA.
+- **[Testes automáticos](testes/test_estudo.py)**: conferem se as partes do programa seguem as regras, como recusar questão sem prova e não esquecer objetivo no plano.
+
 ---
 
 ## Instalação técnica

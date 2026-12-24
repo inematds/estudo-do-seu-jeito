@@ -149,7 +149,7 @@
   .tbl th{font-family:Sora;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
   .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
   @media(max-width:600px){.tbl thead{display:none} .tbl tr{display:block;border-bottom:1px solid var(--line);padding:6px 0} .tbl tr:last-child{border-bottom:none} .tbl td{display:block;border:none;padding:4px 14px}}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 <nav><div class="wrap">
@@ -192,7 +192,7 @@
 
 <main>
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">In a nutshell</span>
+  <span class="kicker chip">What this kit is for</span>
   <p>When a child (or student) starts struggling, the person who wants to help often doesn't know the subject or how to explain it. <strong>Study your way</strong> is a free kit with an 8-step formula. AI teaches you first, then builds a study guide that fits the student's learning style, with diagrams, real-life examples, and questions drawn only from the lesson materials. It also helps test, transparently, which study methods work for them. All you need is an AI chat. To do more, use Claude Code or Codex.</p>
   <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Study your way: learn first, how the teacher assesses, how the student learns, source-only guide, test the methods, the student continues independently" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
@@ -309,6 +309,55 @@
     <div class="card"><h3>🤖 Claude Code or Codex</h3><p>The agent handles the week's work by following the formula, and the kit checks everything.</p></div>
     <div class="card"><h3>🧠 In your Jarvis</h3><p>If you already use the INEMA assistant (INTELECTO), connect the kit and the student can ask on Telegram: "which method is working?"</p></div>
   </div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide and the kit are free. You need an AI chat, and you can start with a free one. Claude Code, which is optional, is paid: check the price on the official website. The kit doesn't charge for usage.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>Explains the subject to you, helps with the plan, turns the photos of the notes into text, and writes the questions. Each conversation uses up your plan's limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>Checks that the quoted passage is in the source, picks the method, builds the student app, the scoreboard, and the test plan. Runs on your computer, without using any AI.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Plan the guide and finalize the summary</td><td data-l="Who does it">🧠 Your chat's AI, with you</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Learn the weak spot before teaching</td><td data-l="Who does it">🧠 Your chat's AI, with you</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Turn the week's photos into text and write goals and questions</td><td data-l="Who does it">🧠 Chat AI, Claude Code, or Codex</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Check that each question's passage is in the source</td><td data-l="Who does it">⚙️ kit program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Pick the study method and show the scoreboard</td><td data-l="Who does it">⚙️ kit program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Generate the student app</td><td data-l="Who does it">⚙️ kit program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Build the day-by-day plan up to the test</td><td data-l="Who does it">⚙️ kit program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+</table></div>
+<p class="cu-n">The kit has no model setting: you choose the model right in the chat or terminal. Lots of photos and long texts every week use up more of your limit.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you help your child or student study the way they learn, with questions drawn from the lesson materials, even if you don't know the subject well. You get everything in the list below. The kit is free: the ready-to-paste prompts work in any AI chat; the program requires Python 3.10 or newer on your computer.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main pieces</h3>
+<ul class="lista sim">
+<li><div><strong>8 ready-to-paste prompts for AI</strong><span>guide the conversation with the AI: make a plan, learn before teaching, set up the week, check answers, and hand off the work.</span></div></li>
+<li><div><strong>The student's study app</strong><span>shows reading, diagrams, real-life examples, common traps, and questions on a page that opens without internet and prints the summary sheet.</span></div></li>
+<li><div><strong>Source check</strong><span>looks in the lesson materials for the passage cited in each question, rejects the question if it can't find it, and flags any student answer that doesn't match.</span></div></li>
+<li><div><strong>Study methods scoreboard</strong><span>suggests a method for each objective, explains why, and shows how many objectives the student mastered with each one, warning you when there's too little data.</span></div></li>
+<li><div><strong>Plan until the test</strong><span>spreads the objectives across the days left, starts with what the student got wrong, and saves the last day for a full review.</span></div></li>
+<li><div><strong>8-step dashboard</strong><span>shows which steps of the formula are done, what's left, and how to do each one, based on your records.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What else is included</h3>
+<ul class="lista sim">
+<li><div><strong>Instructions for Claude Code or Codex (in Portuguese)</strong><span>teaches the AI to plan first, use only the lesson materials, and run the kit with you, step by step.</span></div></li>
+<li><div><strong>Sample subject</strong><span>includes a biology lesson with made-up data, in Portuguese, English, and Spanish, so you can see the kit in action.</span></div></li>
+<li><div><strong>Connection to the Jarvis assistant</strong><span>brings 6 kit features, such as the scoreboard and the test plan, to anyone who already uses INTELECTO v2, a personal AI assistant.</span></div></li>
+<li><div><strong>Automated tests</strong><span>check that the parts of the program follow the rules, such as rejecting a question without a source and never leaving an objective out of the plan.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="comecar"><div class="wrap">

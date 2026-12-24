@@ -92,6 +92,33 @@ Methods: look and redraw · explain out loud · real-life example · answer ques
 | **Claude Code / Codex** | anyone teaching who wants an agent to do the work | skill in `skill/estudo-do-seu-jeito/` |
 | **Jarvis (INTELECTO v2)** | anyone who already has the assistant | `estudo` plugin: 6 tools |
 
+## How much it costs
+
+The guide and the kit are free. You need an AI chat, and you can start with a free one. Claude Code, which is optional, is paid: check the price on the official website. The kit doesn't charge for usage.
+
+- **🧠 AI:** Explains the subject to you, helps with the plan, turns the photos of the notes into text, and writes the questions. Each conversation uses up your plan's limit.
+- **⚙️ Software, no AI:** Checks that the quoted passage is in the source, picks the method, builds the student app, the scoreboard, and the test plan. Runs on your computer, without using any AI.
+
+## What’s in the kit
+
+This kit helps you help your child or student study the way they learn, with questions drawn from the lesson materials, even if you don't know the subject well. Here’s what you get:
+
+**The main pieces**
+
+- **[8 ready-to-paste prompts for AI](estudo/prompts/en)**: guide the conversation with the AI: make a plan, learn before teaching, set up the week, check answers, and hand off the work.
+- **[The student's study app](estudo/guia_html.py)**: shows reading, diagrams, real-life examples, common traps, and questions on a page that opens without internet and prints the summary sheet.
+- **[Source check](estudo/verificador.py)**: looks in the lesson materials for the passage cited in each question, rejects the question if it can't find it, and flags any student answer that doesn't match.
+- **[Study methods scoreboard](estudo/experimento.py)**: suggests a method for each objective, explains why, and shows how many objectives the student mastered with each one, warning you when there's too little data.
+- **[Plan until the test](estudo/plano.py)**: spreads the objectives across the days left, starts with what the student got wrong, and saves the last day for a full review.
+- **[8-step dashboard](estudo/formula.py)**: shows which steps of the formula are done, what's left, and how to do each one, based on your records.
+
+**What else is included**
+
+- **[Instructions for Claude Code or Codex (in Portuguese)](skill/estudo-do-seu-jeito/SKILL.md)**: teaches the AI to plan first, use only the lesson materials, and run the kit with you, step by step.
+- **[Sample subject](estudo/exemplo/en)**: includes a biology lesson with made-up data, in Portuguese, English, and Spanish, so you can see the kit in action.
+- **[Connection to the Jarvis assistant](estudo/intelecto_plugin.py)**: brings 6 kit features, such as the scoreboard and the test plan, to anyone who already uses INTELECTO v2, a personal AI assistant.
+- **[Automated tests](testes/test_estudo.py)**: check that the parts of the program follow the rules, such as rejecting a question without a source and never leaving an objective out of the plan.
+
 ---
 
 ## Technical installation

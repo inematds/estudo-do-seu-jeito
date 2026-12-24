@@ -149,7 +149,7 @@
   .tbl th{font-family:Sora;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
   .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
   @media(max-width:600px){.tbl thead{display:none} .tbl tr{display:block;border-bottom:1px solid var(--line);padding:6px 0} .tbl tr:last-child{border-bottom:none} .tbl td{display:block;border:none;padding:4px 14px}}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -193,7 +193,7 @@
 
 <main>
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em uma frase</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p>Quando o filho (ou o aluno) começa a ir mal, quem quer ajudar costuma não saber a matéria nem o jeito certo de explicar. <strong>Estudo do seu jeito</strong> é um kit grátis com uma fórmula de 8 passos. A IA ensina você primeiro e depois monta um guia de estudo no jeito do aluno, com esquemas, exemplos da vida real e questões tiradas só do material da aula. Também ajuda a testar, sem esconder nada, qual jeito de estudar funciona para ele. Para usar, basta um chat de IA. Para ir além, use o Claude Code ou o Codex.</p>
   <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Estudo do seu jeito: aprenda primeiro, como o professor avalia, como ele aprende, guia só com a fonte, teste dos métodos, ele segue sozinho" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
@@ -310,6 +310,55 @@
     <div class="card"><h3>🤖 Claude Code ou Codex</h3><p>O agente faz o trabalho da semana seguindo a fórmula, e o kit confere tudo.</p></div>
     <div class="card"><h3>🧠 No seu Jarvis</h3><p>Quem já usa o assistente INEMA (INTELECTO) liga o kit, e o aluno pergunta pelo Telegram: "qual método está funcionando?"</p></div>
   </div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia e o kit são gratuitos. Você precisa de um chat de IA, e dá para começar com um gratuito. O Claude Code, que é opcional, é pago: confira o preço no site oficial. O kit não faz cobrança por uso.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Explica a matéria a você, ajuda no plano, passa as fotos das anotações para texto e escreve as questões. Cada conversa gasta o limite do seu plano.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>Confere se o trecho citado está na fonte, escolhe o método, monta o app do aluno, o placar e o plano da prova. Roda no computador, sem gastar IA.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Planejar o guia e fechar o resumo</td><td data-l="Quem faz">🧠 IA do seu chat, com você</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Aprender o ponto fraco antes de ensinar</td><td data-l="Quem faz">🧠 IA do seu chat, com você</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Passar as fotos da semana para texto e escrever objetivos e questões</td><td data-l="Quem faz">🧠 IA do chat, Claude Code ou Codex</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Conferir se o trecho de cada questão está na fonte</td><td data-l="Quem faz">⚙️ programa do kit</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Escolher o método de estudo e mostrar o placar</td><td data-l="Quem faz">⚙️ programa do kit</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Gerar o app do aluno</td><td data-l="Quem faz">⚙️ programa do kit</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Montar o plano dia a dia até a prova</td><td data-l="Quem faz">⚙️ programa do kit</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+</table></div>
+<p class="cu-n">O kit não tem variável de modelo: você escolhe o modelo no próprio chat ou terminal. Muitas fotos e textos longos toda semana gastam mais do limite.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você ajudar seu filho ou aluno a estudar do jeito que ele aprende, com questões tiradas do material da aula, mesmo sem dominar a matéria. Para isso, você recebe tudo o que está na lista abaixo. O kit é grátis: os pedidos prontos funcionam em qualquer chat de IA; o programa pede Python 3.10 ou mais novo no computador.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>8 pedidos prontos para a IA</strong><span>guiam a conversa com a IA: planejar, aprender antes de ensinar, montar a semana, conferir respostas e passar o bastão.</span></div></li>
+<li><div><strong>App de estudo do aluno</strong><span>mostra leitura, esquemas, vida real, pegadinhas e questões numa página que abre sem internet e imprime a folha de resumo.</span></div></li>
+<li><div><strong>Conferência na fonte</strong><span>procura no material da aula o trecho citado em cada questão, recusa se não achar e aponta resposta do aluno que não bate.</span></div></li>
+<li><div><strong>Placar dos métodos de estudo</strong><span>sugere um método por objetivo, diz o motivo e mostra quantos o aluno dominou com cada um, avisando se há pouco dado.</span></div></li>
+<li><div><strong>Plano até a prova</strong><span>divide os objetivos pelos dias que faltam, começa pelo que o aluno errou e deixa o último dia para a revisão geral.</span></div></li>
+<li><div><strong>Painel dos 8 passos</strong><span>mostra quais passos da fórmula já foram feitos, o que falta e como fazer cada um, a partir dos seus registros.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Instruções para o Claude Code ou o Codex</strong><span>ensina a IA a planejar antes, usar só o material da aula e operar o kit com você, passo a passo.</span></div></li>
+<li><div><strong>Matéria de exemplo</strong><span>traz uma aula de biologia com dados inventados, em português, inglês e espanhol, para você ver o kit funcionando.</span></div></li>
+<li><div><strong>Ligação com o assistente Jarvis</strong><span>leva 6 funções do kit, como placar e plano da prova, para quem já usa o INTELECTO v2, um assistente pessoal de IA.</span></div></li>
+<li><div><strong>Testes automáticos</strong><span>conferem se as partes do programa seguem as regras, como recusar questão sem prova e não esquecer objetivo no plano.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="comecar"><div class="wrap">
